@@ -1,0 +1,6 @@
+{
+    "iron_deficiency": 0,
+    "normal": 1,
+    "thyroid_disorder": 2,
+    "vitamin_b12_deficiency": 3
+}
